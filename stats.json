@@ -10,13 +10,13 @@
   "force": "player",
   "format": "realm-stats",
   "kills": {
-    "asteroids": 19462,
+    "asteroids": 19474,
     "enemies": 78756,
     "nests": 344,
     "total": 79420,
     "worms": 320
   },
-  "tick": 9136800,
-  "time": "2026-11-30T19:30:20Z",
+  "tick": 9144000,
+  "time": "2026-11-30T23:07:38Z",
   "version": 1
 }
