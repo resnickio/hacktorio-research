@@ -1,7 +1,7 @@
 {
   "by_planet": {
     "nauvis": {
-      "enemies": 78794,
+      "enemies": 78818,
       "nests": 344,
       "worms": 320
     }
@@ -10,13 +10,13 @@
   "force": "player",
   "format": "realm-stats",
   "kills": {
-    "asteroids": 21628,
-    "enemies": 78794,
+    "asteroids": 21664,
+    "enemies": 78818,
     "nests": 344,
-    "total": 79458,
+    "total": 79482,
     "worms": 320
   },
-  "tick": 9309600,
-  "time": "2026-12-04T10:20:17Z",
+  "tick": 9316800,
+  "time": "2026-12-04T13:57:23Z",
   "version": 1
 }
