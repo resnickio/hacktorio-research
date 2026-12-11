@@ -1,11 +1,11 @@
 {
   "evolution": {
     "nauvis": 0.9255,
-    "vulcanus": 0.1165
+    "vulcanus": 0.1166
   },
   "format": "hacktorio-status",
   "game_version": "2.1.24",
-  "map_age_seconds": 160652,
+  "map_age_seconds": 160685,
   "max_players": 4,
   "mods": {
     "AutoDeconstruct": "1.1.4",
@@ -31,6 +31,6 @@
   "players_online": 0,
   "up": true,
   "up_since": "2026-12-09T06:30:54Z",
-  "updated": "2026-12-11T07:56:16Z",
+  "updated": "2026-12-11T08:56:16Z",
   "version": 1
 }
