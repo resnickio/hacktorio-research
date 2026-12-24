@@ -5,7 +5,7 @@
   },
   "format": "hacktorio-status",
   "game_version": "2.1.24",
-  "map_age_seconds": 171442,
+  "map_age_seconds": 171476,
   "max_players": 4,
   "mods": {
     "AutoDeconstruct": "1.1.4",
@@ -31,6 +31,6 @@
   "players_online": 0,
   "up": true,
   "up_since": "2026-12-09T06:30:54Z",
-  "updated": "2026-12-24T21:11:16Z",
+  "updated": "2026-12-24T22:12:50Z",
   "version": 1
 }
