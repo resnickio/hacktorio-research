@@ -1,11 +1,11 @@
 {
   "evolution": {
     "nauvis": 0.9258,
-    "vulcanus": 0.1498
+    "vulcanus": 0.1499
   },
   "format": "hacktorio-status",
   "game_version": "2.1.24",
-  "map_age_seconds": 171744,
+  "map_age_seconds": 171763,
   "max_players": 4,
   "mods": {
     "AutoDeconstruct": "1.1.4",
@@ -17,7 +17,7 @@
     "Todo-List": "19.15.3",
     "bullet-trails": "0.8.0",
     "flib": "0.17.2",
-    "mining-patch-planner": "1.7.22",
+    "mining-patch-planner": "1.7.23",
     "pump": "2.2.7",
     "realm-director": "0.2.1",
     "realm-kits": "0.1.0",
@@ -30,7 +30,7 @@
   },
   "players_online": 0,
   "up": true,
-  "up_since": "2026-12-09T06:30:54Z",
-  "updated": "2026-12-25T06:17:16Z",
+  "up_since": "2026-12-25T06:49:37Z",
+  "updated": "2026-12-25T06:51:31Z",
   "version": 1
 }
